@@ -29,19 +29,19 @@
                 </p>
 
                 <div class="social-links">
-                    <a href="mailto:yuerans@uw.edu">
+                    <a aria-label="Email" href="mailto:yuerans@uw.edu">
                         <i class="fa-solid fa-envelope"></i>
                     </a>
     
-                    <a href="https://github.com/sun770311">
+                    <a aria-label="GitHub" href="https://github.com/sun770311">
                         <i class="fa-brands fa-github"></i>
                     </a>
     
-                    <a href="https://www.linkedin.com/in/yueran-sun/">
+                    <a aria-label="LinkedIn" href="https://www.linkedin.com/in/yueran-sun/">
                         <i class="fa-brands fa-linkedin"></i>
                     </a>
     
-                    <a href="https://scholar.google.com/citations?user=jUCZfpQAAAAJ&hl=en">
+                    <a aria-label="Google Scholar" href="https://scholar.google.com/citations?user=jUCZfpQAAAAJ&hl=en">
                         <i class="ai ai-google-scholar"></i>
                     </a>
     
@@ -57,152 +57,65 @@
             </div>
         </header>
 
-        <nav class="navbar">
-            <a href="#about">About</a>
-            <a href="#publications">Publications</a>
-            <a href="#projects">Projects</a>
+        <nav class="navbar" aria-label="Main">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="about.html">About Me</a>
         </nav>
 
-        <main>
-            <section id="about">
+        <main class="home">
+            <section class="intro" id="about">
+                <h2>Hi, I'm Hannah!</h2>
                 <p>
-                    Hi! I'm Hannah Sun, a Master's student in Data Science at the University of Washington. 
-                    I'm involved in two research labs at the UW iSchool: the 
-                    <a href="https://l4cch.github.io/lab-website/">Lab for Computing Cultural Heritage (L4CCH)</a> and the 
-                    <a href="https://www.llwang.net/publications/">Language Accessibility Research (LARCH) Lab</a>. I'm 
-                    also a research fellow in the <a href="https://sparai.org/">SPAR</a> program. My research is broadly 
-                    motivated by how AI systems interact with human knowledge, reasoning, and behavior. 
-                    In computational humanities, I investigate how modern machine learning methods enable scholars to explore 
-                    large-scale cultural heritage collections, revealing patterns and relationships that complement traditional 
-                    close reading. My HCI research studies how AI-assisted interfaces can support comprehension of 
-                    scientific information without replacing users' own reasoning. More recently, my work with SPAR examines 
-                    human behavioral phenomena in language models, including how social information and interactions with 
-                    other agents can influence their judgments and behavior. If our research interests align, I'd love to connect!
-                    <br>
-                    <br>
-                    I am currently preparing Ph.D. applications for Fall 2027 and look forward to continuing this
-                    line of research in graduate study.
+                    I study how AI can make information more accessible and support human comprehension, with a focus on human-computer interaction and digital humanities.
                 </p>
-
+                <p>
+                    At UW, I work with the <a href="https://larchlab.org/">LARCH Lab</a> on
+                    reading comprehension and information accessibility, and with
+                    <a href="https://l4cch.github.io/lab-website/">L4CCH</a> on using
+                    machine learning to study historical collections.
+                </p>
             </section>
+
+            <aside aria-labelledby="updates">
+                <h2 id="updates">Updates</h2>
+                <ol class="timeline">
+                    <li>
+                        <time datetime="2026-12">Dec 2026</time>
+                        I presented <a href="projects.html#spar">my poster</a> at SPAR Demo Day.
+                    </li>
+                    <li>
+                        <time datetime="2026-12">Dec 2026</time>
+                        🎉 Excited to share that our paper <a href="#chi">Easy Reading Is Not Deep Reading</a> was accepted
+                        to CHI 2027!
+                    </li>
+                    <li>
+                        <time datetime="2026-10">Oct 2026</time>
+                        🎉 Our paper <a href="https://arxiv.org/abs/2606.16209">Viral Images</a> was accepted
+                        for a long oral presentation at CHR 2027!
+                    </li>
+                </ol>
+            </aside>
 
             <section id="publications">
                 <h2>Publications</h2>
-            
-                <div class="publication">
-            
-                    <p class="pub-authors">
-                        Kumar, A., Glazko, K., <strong>Sun, Y.</strong>, Harniss, M.,
-                        Wang, L. L., &amp; Mankoff, J.
-                        (2026)
-                    </p>
-            
-                    <p class="pub-title">
-                        <a href="https://doi.org/10.1145/3805689.3806722" target="_blank">
-                            <em>Beyond Readability Metrics: Plain Language Priorities in Disability Advocacy Organizations</em>
-                        </a>
-                    </p>
-            
-                    <p class="pub-venue">
-                        <em>Proceedings of the 2026 ACM Conference on Fairness, Accountability,
-                        and Transparency (FAccT '26)</em>, pp. 7864–7892.
-                    </p>
-            
-                </div>
-            
-                <div class="publication">
-            
-                    <p class="pub-authors">
-                        Buccalon, B., <strong>Sun, Y.</strong>, &amp; Lee, B. C. G.
-                        (2026)
-                    </p>
-            
-                    <p class="pub-title">
-                        <a href="https://arxiv.org/abs/2606.16209" target="_blank">
-                            <em>Viral Images: Identifying Reprintings within 1.5 Million Newspaper Photographs in Chronicling America</em>
-                        </a>
-                    </p>
-            
-                    <p class="pub-venue">
-                        Accepted to <em>Computational Humanities Research (CHR) 2027</em>
-                        — Long Oral Presentation.
-                    </p>
-            
-                </div>
-
-                <div class="publication">
-            
-                    <p class="pub-authors">
-                        Kumar, A., <strong>Sun, Y.<sup>*</sup></strong>, Memon, S. A.<sup>*</sup>, &amp; Wang, L. L.
-                        (Under Review)
-                    </p>
-            
-                    <p class="pub-title">
-                        <em>Easy Reading Is Not Deep Reading: A Classroom Study of AI-Assisted Elaborative Interrogation on Reader Comprehension</em>
-                    </p>
-            
-                    <p class="pub-venue">
-                        Submitted to <em>ACM CHI 2027</em>.
-                    </p>
-
-                    <p class="pub-venue">
-                        <sup>*</sup><em>Equal contribution.</em>
-                    </p>
-            
-                </div>
-            
-            </section>
-
-            <section id="projects" aria-labelledby="projects-heading">
-                <h2 id="projects-heading">Current Projects</h2>
-
-                <div class="project-grid">
-                    <article class="project-card">
-                        <p class="project-label">SPAR · AI Safety</p>
-                        <h3>Social Influence in Language Models</h3>
-                        <p>
-                            Investigating when and why language models revise their judgments during
-                            collaborative problem solving, using counterfactual and mechanistic analyses
-                            to study social commitment and psychological reactance.
-                        </p>
-                        <p class="project-collaborator">Mentor: Emilio Barkett</p>
-                        <a href="https://sparai.org/projects/f26/rec3euodKyEvpcC6t/">About the SPAR project &rarr;</a>
-                    </article>
-
-                    <article class="project-card">
-                        <p class="project-label">Independent Study · L4CCH</p>
-                        <h3>Recovering Hidden Scientific Labor from Oral Histories: Developing and Evaluating Evidence-Preserving Extraction Methods</h3>
-                        <p>
-                            Creating a human-annotated benchmark that records who contributed, what they contributed, the type of contribution, the speaker/source of the claim, the supporting transcript evidence, and how explicitly the contribution is expressed.
-                            These results will then inform the design of a separate evidence-preserving extraction strategy intended specifically for oral-history testimony.
-                        </p>
-                        <p class="project-collaborator">Advisor: Prof. Benjamin Charles Germain Lee</p>
-                        <a href="https://l4cch.github.io/lab-website/">About L4CCH &rarr;</a>
-                    </article>
-
-                    <article class="project-card">
-                        <p class="project-label">Reddit Project · LARCH Lab</p>
-                        <h3>Accessibility in Chronic Illness Discussions</h3>
-                        <p>
-                            Conducting qualitative annotation of chronic illness discussions on Reddit
-                            to characterize accessibility barriers and solutions related to
-                            symptom management.
-                        </p>
-                        <p class="project-collaborator">PI: Prof. Lucy Lu Wang</p>
-                        <a href="https://larchlab.org/publications/">Research from LARCH Lab &rarr;</a>
-                    </article>
-
-                    <article class="project-card project-card-cv">
-                        <p class="project-label">More About My Work</p>
-                        <h3>Research &amp; Experience</h3>
-                        <p>
-                            See my CV for past projects, publications, teaching, and industry experience.
-                        </p>
-                        <a href="files/yueransunCV.pdf" target="_blank" rel="noopener">View my CV (PDF) &rarr;</a>
-                    </article>
-                </div>
+                <article id="chi">
+                    <p class="label">CHI 2027 · Accepted</p>
+                    <h3>Easy Reading Is Not Deep Reading: A Classroom Study of AI-Assisted Elaborative Interrogation on Reader Comprehension</h3>
+                    <p>Kumar, A., <strong>Sun, Y.<sup>*</sup></strong>, Memon, S. A.<sup>*</sup>, &amp; Wang, L. L.</p>
+                    <small>* Equal contribution</small>
+                </article>
+                <article id="chr">
+                    <p class="label">CHR 2027 · Long oral presentation</p>
+                    <h3><a href="https://arxiv.org/abs/2606.16209">Viral Images: Identifying Reprintings within 1.5 Million Newspaper Photographs in Chronicling America</a></h3>
+                    <p>Buccalon, B., <strong>Sun, Y.</strong>, &amp; Lee, B. C. G.</p>
+                </article>
+                <article>
+                    <p class="label">FAccT 2026 · pp. 7864–7892</p>
+                    <h3><a href="https://doi.org/10.1145/3805689.3806722">Beyond Readability Metrics: Plain Language Priorities in Disability Advocacy Organizations</a></h3>
+                    <p>Kumar, A., Glazko, K., <strong>Sun, Y.</strong>, Harniss, M., Wang, L. L., &amp; Mankoff, J.</p>
+                </article>
             </section>
         </main>
-
     </body>
 </html>
